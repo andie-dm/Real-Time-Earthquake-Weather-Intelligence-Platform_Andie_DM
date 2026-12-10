@@ -1,4 +1,4 @@
-# Real-Time Earthquake & Weather Intelligence Platform
+# Real-Time-Earthquake-Weather-Intelligence-Platform_Andie_DM
 
 **Track A: Earthquake & Weather Alerts (geospatial)** on **Databricks** (Delta Lake, PySpark,
 medallion architecture).
