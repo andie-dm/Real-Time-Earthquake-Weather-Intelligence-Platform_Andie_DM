@@ -1,0 +1,4 @@
+# Runtime: ingestion + local loading (sqlite3 ships with Python)
+requests>=2.31,<3
+# Development / tests
+pytest>=7.4

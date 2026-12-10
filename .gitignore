@@ -1,0 +1,12 @@
+.env
+data/
+__pycache__/
+.pytest_cache/
+*.tmp
+.venv/
+.DS_Store
+# keep only the committed samples from the landing zone
+landing_zone/**
+!landing_zone/sample/
+!landing_zone/sample/**
+!landing_zone/README.md
